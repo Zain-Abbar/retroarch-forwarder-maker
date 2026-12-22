@@ -19,7 +19,7 @@ You use this at your own risk. No games, keys or Nintendo files are included.
 - Your own games, ideally in folders named per system (`gba`, `snes`, `psx`, ...)
 
 ## Install
-1. Download `forwarder-maker.nro` from Releases and copy it to `sdmc:/switch/`.
+1. [Download `forwarder-maker.nro`](https://github.com/Zain-Abbar/retroarch-forwarder-maker/releases/latest/download/forwarder-maker.nro) and copy it to `sdmc:/switch/`.
 2. Open the Homebrew Menu by holding R while starting a game (not from the Album).
 3. Tap games to tick them, press R to review, then X to install.
 
