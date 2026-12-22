@@ -1,0 +1,7 @@
+node_modules
+romfs/main.js
+*.nro
+*.nsp
+*.keys
+steamgriddb.txt
+test/sim/out*

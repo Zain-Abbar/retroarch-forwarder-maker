@@ -1,0 +1,10 @@
+import { Button as B } from '@nx.js/constants';
+let t=0; const step=async()=>tick(t+=20);
+const tap=async b=>{PAD.add(b);await step();PAD.delete(b);await step();};
+const wait=async()=>{for(let i=0;i<6;i++) await step();};
+const show=l=>console.log('--- '+l+'\n'+SHOT.filter(s=>s.length>1).join('\n'));
+await import('../../src/main.js'); await wait();
+await tap(B.ZR); await tap(B.Up); show('art'); await tap(B.A); show('keyboard');
+await tap(B.A); await tap(B.Right); await tap(B.A); await tap(B.A); await tap(B.B); await tap(B.X); show('saved');
+console.log('file:', new TextDecoder().decode(Switch.readFileSync('sdmc:/switch/shortcut-maker/steamgriddb.txt')));
+process.exit(0);

@@ -1,0 +1,31 @@
+{
+  "name": "forwarder-maker",
+  "version": "1.0.0",
+  "description": "Forwarder Maker for RetroArch on Nintendo Switch",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "nro": "esbuild --bundle --target=es2022 --format=esm --outfile=romfs/main.js src/main.js && nxjs-nro"
+  },
+  "author": "Zain-Abbar",
+  "license": "GPL-2.0-only",
+  "dependencies": {
+    "@nx.js/clkrst": "^1.0.1",
+    "@nx.js/constants": "^0.4.1",
+    "@nx.js/install-title": "^0.0.3",
+    "@nx.js/ncm": "^1.2.0",
+    "@nx.js/runtime": "^0.0.69",
+    "@tootallnate/nacp": "^0.2.1",
+    "jimp": "^1.6.0"
+  },
+  "devDependencies": {
+    "@nx.js/nro": "^0.0.69",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  },
+  "type": "module",
+  "nacp": {
+    "id": "01c7d19eae2b0000",
+    "title": "Forwarder Maker",
+    "userAccountSaveDataSize": "0"
+  }
+}

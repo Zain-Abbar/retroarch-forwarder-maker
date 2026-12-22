@@ -1,0 +1,10 @@
+import { Button as B } from '@nx.js/constants';
+let t=0; const step=async()=>tick(t+=20);
+const tap=async b=>{PAD.add(b);await step();PAD.delete(b);await step();};
+const show=l=>console.log('--- '+l+'\n'+SHOT.join('\n'));
+await import('../../src/main.js');
+for(let i=0;i<5;i++) await step(); show('list');
+await tap(B.A); await tap(B.R); show('confirm');
+await tap(B.X); for(let i=0;i<100&&!SHOT.some(s=>s.startsWith('Created'));i++) await step(); show('done');
+console.log('NSPs', NSPS.length, NSPS[0]&&Buffer.from(NSPS[0].slice(0,4)).toString(), NSPS[0]?.length);
+process.exit(0);
